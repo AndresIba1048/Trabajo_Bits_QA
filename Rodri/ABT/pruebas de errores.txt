@@ -1,0 +1,8 @@
+
+al actualizar se borran los datos subidos
+no muestra las oficinas departementales en el mapa pin en el registro
+todos los formularios deben utilizar cvs como formato principal. critico
+etiquetas y placeholder debe cambiar, el cuadro de texto validad caracteres especiales
+
+Verficar en el manual usuarios configurados
+
